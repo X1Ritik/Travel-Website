@@ -1,0 +1,130 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #293527; /* Dark green base */
+  padding: 0.6rem 1.5rem;
+  color: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10; /* Ensure it stays on top of other content */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.5); /* Subtle shadow for depth */
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav img {
+  height: 3rem;
+  width: 3rem;
+  border-radius: 1.5rem;
+}
+
+.nav h2 {
+  margin-top: 0.7rem;
+  margin-left: 1rem;
+  color: #e0e0e0; /* Soft gray for logo text */
+  font-weight: 600;
+}
+
+.nav1 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  list-style-type: none;
+}
+
+.nav1 li {
+  padding: 1rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  font-size: 17.5px;
+  color: white;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #d4d4d4; /* Neutral gray for links */
+  transition: color 0.3s, background-color 0.3s, transform 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #3d4a3d; /* Slightly lighter green for hover effect */
+  color: #00ff85; /* Bright neon green hover */
+  border-radius: 4px;
+  transform: scale(1.05); /* Subtle scale effect */
+}
+
+.red {
+  text-decoration: none;
+  color: #00ff85; /* Neon green for active links */
+  border-bottom: 2px solid #00ff85; /* Underline for active links */
+}
+
+/* Hamburger menu styles */
+.hamburger {
+  display: none;
+  /* Initially hide the hamburger menu */
+  flex-direction: column;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.line {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 3px 0;
+  border-radius: 2px;
+}
+
+.nav1.show {
+  background-color: #333; /* Dark background for mobile nav */
+}
+
+@media (max-width: 956px) {
+  .nav1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    position: fixed;
+    top: 0;
+    left: -100%;
+    background-color: #333; /* Dark greenish black */
+    width: 260px;
+    height: 100%;
+    transition: left 0.5s ease;
+    z-index: 9; /* Ensure it stays below the navbar */
+    text-align: center;
+  }
+
+  .nav1.show {
+    left: 0;
+  }
+
+  .nav-link {
+    padding: 1rem 0;
+    width: 100%;
+    color: #d4d4d4; /* Neutral gray */
+  }
+
+  .nav-link:hover {
+    background-color: #3d4a3d; /* Slight hover effect for mobile */
+    color: #00ff85; /* Neon green hover */
+    border-radius: 5px;
+  }
+
+  .hamburger {
+    display: flex;
+    padding-left: 1rem;
+  }
+}

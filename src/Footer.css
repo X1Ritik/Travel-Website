@@ -1,0 +1,34 @@
+/* Small Footer Container */
+.small-footer {
+    background-color: #293527; /* Matches your navbar background */
+    color: #fff;
+    padding: 10px 0; /* Minimal padding */
+    text-align: center;
+    font-size: 30px;
+    padding-top:2rem;
+    padding-bottom: 2rem;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.footer-container p {
+    margin: 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #4CAF50; /* Hover color */
+}

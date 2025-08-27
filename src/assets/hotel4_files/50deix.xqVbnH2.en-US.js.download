@@ -1,0 +1,1 @@
+(this.$WP=this.$WP||[]).push(["50deix",(t,r)=>{var i,e,s,a,n=({totalCount:t,onClick:r,icon:n})=>{var h=a();return i(s,{size:"small",onClick:r&&(t=>{t.stopPropagation(),r()}),children:[n&&e(n,{size:20,marginRight:"spacing-01"}),h.formatNumber("integer",t)]})};return[()=>{t("P",n)},[t=>(i=t.jsxs,e=t.jsx),t=>s=t.default,t=>a=t.useIntlFormatter]]},["21h32l","jppfwt","7thqz4"]]);

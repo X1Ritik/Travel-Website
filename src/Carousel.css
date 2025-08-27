@@ -1,0 +1,26 @@
+/* src/CarouselCustom.css */
+
+/* Custom styles for the carousel */
+.carousel .slide {
+    background: none;
+    border: none;
+}
+
+.carousel .carousel .control-arrow {
+    display: none;
+}
+
+.carousel .control-dots {
+    display: none;
+}
+
+.carousel .carousel-status {
+    display: none;
+}
+
+.carousel img {
+    width: 70%;
+    height: 31rem;
+    border-radius: 8px; /* Example of custom styling */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Example of custom styling */
+}

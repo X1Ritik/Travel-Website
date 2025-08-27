@@ -1,0 +1,59 @@
+body{
+    padding:0px;
+    margin:0px;
+}
+.sign{
+    background-image: url("travel_HD\ \(1\).jpg.crdownload");
+    font-family: "Roboto", sans-serif;
+    height: 98vh;
+    width: 200vh;
+    background-color: #181818;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size:1rem;
+    color: black;
+}
+.signup-container {
+    background-color: rgb(181, 232, 232);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.signup-container h1, .signup-container h2 {
+    margin: 0 0 20px 0;
+}
+.signup-container img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+.signup-container label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+.signup-container input[type="text"],
+.signup-container input[type="email"],
+.signup-container input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.signup-container button {
+    background-color: #66ffcc;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.signup-container button:hover {
+    background-color: #33ff99;
+}
